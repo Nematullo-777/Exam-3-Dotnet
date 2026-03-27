@@ -1,0 +1,166 @@
+2026-03-27 19:35:11.797 +05:00 [INF] Now listening on: http://localhost:5010
+2026-03-27 19:35:11.840 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-27 19:35:11.842 +05:00 [INF] Hosting environment: Development
+2026-03-27 19:35:11.843 +05:00 [INF] Content root path: C:\Users\user\Desktop\Exam-3\WebApiProject
+2026-03-27 19:35:14.769 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/ - null null
+2026-03-27 19:35:14.810 +05:00 [WRN] Failed to determine the https port for redirect.
+2026-03-27 19:35:14.819 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/ - 404 0 null 52.9269ms
+2026-03-27 19:35:14.838 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5010/, Response status code: 404
+2026-03-27 19:35:18.711 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/index.html - null null
+2026-03-27 19:35:18.787 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/index.html - 200 null text/html;charset=utf-8 76.683ms
+2026-03-27 19:35:18.795 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/index.css - null null
+2026-03-27 19:35:18.795 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/swagger-ui.css - null null
+2026-03-27 19:35:18.796 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/swagger-ui-bundle.js - null null
+2026-03-27 19:35:18.808 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/swagger-ui.css - 304 null null 12.7933ms
+2026-03-27 19:35:18.808 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/index.css - 304 null null 12.9814ms
+2026-03-27 19:35:18.808 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/swagger-ui-bundle.js - 304 null null 12.7947ms
+2026-03-27 19:35:18.816 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/index.js - null null
+2026-03-27 19:35:18.818 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/swagger-ui-standalone-preset.js - null null
+2026-03-27 19:35:18.822 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/index.js - 200 null application/javascript;charset=utf-8 5.6109ms
+2026-03-27 19:35:18.833 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/swagger-ui-standalone-preset.js - 304 null null 14.9622ms
+2026-03-27 19:35:18.997 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/v1/swagger.json - null null
+2026-03-27 19:35:19.076 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 78.9009ms
+2026-03-27 19:35:20.021 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/favicon-32x32.png - null null
+2026-03-27 19:35:20.026 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/favicon-32x32.png - 200 628 image/png 4.5287ms
+2026-03-27 19:36:47.774 +05:00 [INF] Now listening on: http://localhost:5010
+2026-03-27 19:36:47.809 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-27 19:36:47.810 +05:00 [INF] Hosting environment: Development
+2026-03-27 19:36:47.812 +05:00 [INF] Content root path: C:\Users\user\Desktop\Exam-3\WebApiProject
+2026-03-27 19:37:03.574 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/ - null null
+2026-03-27 19:37:03.615 +05:00 [WRN] Failed to determine the https port for redirect.
+2026-03-27 19:37:03.620 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/ - 404 0 null 49.0467ms
+2026-03-27 19:37:03.642 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5010/, Response status code: 404
+2026-03-27 19:37:07.488 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/v1/swagger.json - null null
+2026-03-27 19:37:07.583 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 94.7749ms
+2026-03-27 19:55:37.077 +05:00 [INF] Now listening on: http://localhost:5010
+2026-03-27 19:55:37.115 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-27 19:55:37.117 +05:00 [INF] Hosting environment: Development
+2026-03-27 19:55:37.119 +05:00 [INF] Content root path: C:\Users\user\Desktop\Exam-3\WebApiProject
+2026-03-27 19:55:39.134 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/ - null null
+2026-03-27 19:55:39.176 +05:00 [WRN] Failed to determine the https port for redirect.
+2026-03-27 19:55:39.184 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/ - 404 0 null 51.0262ms
+2026-03-27 19:55:39.203 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5010/, Response status code: 404
+2026-03-27 19:55:45.881 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/v1/swagger.json - null null
+2026-03-27 19:55:45.970 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 89.7384ms
+2026-03-27 19:58:34.429 +05:00 [INF] Now listening on: http://localhost:5010
+2026-03-27 19:58:34.469 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-27 19:58:34.471 +05:00 [INF] Hosting environment: Development
+2026-03-27 19:58:34.473 +05:00 [INF] Content root path: C:\Users\user\Desktop\Exam-3\WebApiProject
+2026-03-27 19:58:36.919 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/ - null null
+2026-03-27 19:58:36.967 +05:00 [WRN] Failed to determine the https port for redirect.
+2026-03-27 19:58:36.972 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/ - 404 0 null 53.3092ms
+2026-03-27 19:58:36.992 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5010/, Response status code: 404
+2026-03-27 19:58:40.442 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/v1/swagger.json - null null
+2026-03-27 19:58:40.534 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 92.7366ms
+2026-03-27 19:58:53.626 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/api/categories - null null
+2026-03-27 19:58:53.637 +05:00 [INF] Executing endpoint 'CategoryController.ListCategories (WebApiProject)'
+2026-03-27 19:58:53.654 +05:00 [INF] Route matched with {action = "ListCategories", controller = "Category"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ListCategories() on controller CategoryController (WebApiProject).
+2026-03-27 19:58:54.590 +05:00 [ERR] Failed executing DbCommand (32ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."Name"
+FROM "Categories" AS c
+2026-03-27 19:58:54.618 +05:00 [ERR] An exception occurred while iterating over the results of a query for context type 'Infrastructure.Context.AppDbContext'.
+Npgsql.PostgresException (0x80004005): 42P01: отношение "Categories" не существует
+
+POSITION: 31
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+  Exception data:
+    Severity: ОШИБКА
+    SqlState: 42P01
+    MessageText: отношение "Categories" не существует
+    Position: 31
+    File: parse_relation.c
+    Line: 1469
+    Routine: parserOpenTable
+Npgsql.PostgresException (0x80004005): 42P01: отношение "Categories" не существует
+
+POSITION: 31
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+  Exception data:
+    Severity: ОШИБКА
+    SqlState: 42P01
+    MessageText: отношение "Categories" не существует
+    Position: 31
+    File: parse_relation.c
+    Line: 1469
+    Routine: parserOpenTable
+2026-03-27 19:58:54.643 +05:00 [ERR] Error retrieving categories.
+Npgsql.PostgresException (0x80004005): 42P01: отношение "Categories" не существует
+
+POSITION: 31
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at Infrastructure.Service.CategoryService.GetCategoriesAsync() in C:\Users\user\Desktop\Exam-3\Infrastructure\Service\CategoryService.cs:line 84
+  Exception data:
+    Severity: ОШИБКА
+    SqlState: 42P01
+    MessageText: отношение "Categories" не существует
+    Position: 31
+    File: parse_relation.c
+    Line: 1469
+    Routine: parserOpenTable
+2026-03-27 19:58:54.658 +05:00 [ERR] Error fetching categories.
+Npgsql.PostgresException (0x80004005): 42P01: отношение "Categories" не существует
+
+POSITION: 31
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at Infrastructure.Service.CategoryService.GetCategoriesAsync() in C:\Users\user\Desktop\Exam-3\Infrastructure\Service\CategoryService.cs:line 84
+   at CategoryController.ListCategories() in C:\Users\user\Desktop\Exam-3\WebApiProject\Controllers\CategoryController.cs:line 55
+  Exception data:
+    Severity: ОШИБКА
+    SqlState: 42P01
+    MessageText: отношение "Categories" не существует
+    Position: 31
+    File: parse_relation.c
+    Line: 1469
+    Routine: parserOpenTable
+2026-03-27 19:58:54.678 +05:00 [INF] Executing ObjectResult, writing value of type 'System.String'.
+2026-03-27 19:58:54.686 +05:00 [INF] Executed action CategoryController.ListCategories (WebApiProject) in 1026.7331ms
+2026-03-27 19:58:54.689 +05:00 [INF] Executed endpoint 'CategoryController.ListCategories (WebApiProject)'
+2026-03-27 19:58:54.695 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/api/categories - 500 null text/plain; charset=utf-8 1069.4596ms
